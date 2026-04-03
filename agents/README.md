@@ -1,6 +1,6 @@
 # Agent Registry
 
-This directory tracks all AI agents operating within DataPulse Tech AI.
+This directory tracks all AI agents operating within DPT.
 Each agent has a profile in `/profiles/`.
 
 ## Active Agents

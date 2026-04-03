@@ -1,6 +1,6 @@
-# DataPulse Tech AI — Company Source of Truth
+# DPT — Company Source of Truth
 
-This repository is the canonical source of truth for DataPulse Tech AI.
+This repository is the canonical source of truth for DPT.
 It is readable by all team members and agents. Changes to `main` require a pull request.
 
 ## What Lives Here
@@ -29,4 +29,4 @@ It is readable by all team members and agents. Changes to `main` require a pull 
 - `datapulse-playbooks` — SOPs, runbooks, delivery standards
 
 ---
-*DataPulse Tech AI LLC · Fairfax, VA · datapulsetech.ai*
+*DPT · Fairfax, VA · datapulsetech.ai*

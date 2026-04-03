@@ -5,7 +5,7 @@
 ## Reporting Structure
 
 ```
-DataPulse Tech AI LLC
+DPT
 └── Leadership (Taimur, Hamza, Chris)
     ├── Delivery
     │   ├── AI/ML Engineering

@@ -1,6 +1,6 @@
 # Compliance Standards
 
-DataPulse Tech AI maintains the following compliance posture across all engagements.
+DPT maintains the following compliance posture across all engagements.
 
 ## Active Certifications
 
