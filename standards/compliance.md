@@ -32,7 +32,7 @@ National Institute of Standards and Technology frameworks (SP 800-53, CSF).
 ## Data Handling Rules
 
 - No PII in public repositories
-- Sensitive client data lives in `datapulse-ops` (private)
+- Sensitive client data lives in `dpt-ops` (private)
 - Classified material handled per contract-specific protocols
 - All agents must respect data classification before writing to any repo
 

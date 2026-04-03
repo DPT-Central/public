@@ -21,12 +21,12 @@ It is readable by all team members and agents. Changes to `main` require a pull 
 - **Agents pull before acting** — always read latest state before making decisions
 - **Agents push via PR** — propose changes, do not force-push
 - **Tags mark milestones** — e.g., `q1-2026`, `onboarding-v2`
-- **Keep client PII and sensitive data out of this repo** — use `datapulse-ops` for sensitive state
+- **Keep client PII and sensitive data out of this repo** — use `dpt-ops` for sensitive state
 
 ## Companion Repositories
 
-- `datapulse-ops` — Private agent coordination, task state, memory sync
-- `datapulse-playbooks` — SOPs, runbooks, delivery standards
+- `dpt-ops` — Private agent coordination, task state, memory sync
+- `dpt-playbooks` — SOPs, runbooks, delivery standards
 
 ---
 *DPT · Fairfax, VA · datapulsetech.ai*
